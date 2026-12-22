@@ -18,7 +18,7 @@ def ask_llm(question):
         base_url="https://api.groq.com/openai/v1",
     )
     r = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="llama-3.1-8b-instant",
         temperature=0,
         messages=[
             {"role": "system", "content": SYSTEM},
