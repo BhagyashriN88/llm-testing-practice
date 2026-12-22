@@ -2,7 +2,7 @@ import pytest
 from bot import ask_bot
 
 @pytest.mark.parametrize("question, expected", [
-    ("What is the refund policy?", "30 days"),
+    ("What is the refund policy?", "60 days"),
     ("How long does shipping take?", "5 business days"),
     ("When is support available?", "Monday to Friday"),
 ])
